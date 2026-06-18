@@ -8,4 +8,4 @@
 
 ## 📹 Videó a kész modellről
 
-<video src="car_animation.mp4" width="100%" controls autoplay loop muted></video>
+<video src="https://github.com/user-attachments/assets/802c0ade-e455-4972-b0fe-7b183c83dacb" width="100%" controls autoplay loop muted></video>
